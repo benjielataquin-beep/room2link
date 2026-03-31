@@ -1,0 +1,165 @@
+style1.css
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background-color: #1c1c1c; /* dark gym tone */
+  color: #f5f5f5;
+  height: 100vh;
+  position: fixed;
+  padding-top: 20px;
+}
+
+.sidebar .logo-container {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.sidebar .logo-img {
+  width: 70px;
+  margin-bottom: 8px;
+}
+
+.sidebar .logo-text {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ff6f00; /* accent color */
+}
+
+.sidebar a {
+  display: block;
+  color: #f5f5f5;
+  text-decoration: none;
+  padding: 12px 20px;
+  transition: background 0.3s;
+}
+
+.sidebar a:hover, .sidebar a.active {
+  background-color: #ff6f00;
+  color: #fff;
+}
+
+/* Main container */
+.main-container {
+  margin-left: 220px;
+  padding: 30px;
+  background-color: #f0f0f0;
+  min-height: 100vh;
+}
+
+/* Form container */
+.form-container {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 6px;
+  max-width: 600px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.form-title {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #1c1c1c;
+}
+
+.unified-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 15px;
+}
+
+.unified-form label {
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.form-input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  outline: none;
+}
+
+.form-input:focus {
+  border-color: #ff6f00;
+}
+
+#status {
+  padding: 8px 10px;
+}
+
+.btn-submit {
+  grid-column: span 2;
+  padding: 10px 0;
+  background-color: #ff6f00;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-submit:hover {
+  background-color: #e65c00;
+}
+
+/* Table */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.unified-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.unified-table thead {
+  background-color: #1c1c1c;
+  color: #fff;
+}
+
+.unified-table th, .unified-table td {
+  padding: 10px 12px;
+  text-align: left;
+}
+
+.unified-table tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.unified-table tbody tr:hover {
+  background-color: #f0f0f0;
+}
+
+.unified-table td button.edit {
+  background-color: #1abc9c;
+  color: #fff;
+  padding: 4px 8px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.unified-table td button.delete {
+  background-color: #e74c3c;
+  color: #fff;
+  padding: 4px 8px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
